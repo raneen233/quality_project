@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Navbar 'Services' link opens /serv</description>
+   <name>S1-KAT-17</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f185dc55-0817-4b94-97e8-9bc3fc59f385</testCaseGuid>
+</TestCaseEntity>

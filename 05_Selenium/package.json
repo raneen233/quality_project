@@ -1,0 +1,15 @@
+{
+  "name": "electrycle-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:s1": "mocha tests/S1 --timeout 60000",
+    "test:s1:report": "mocha tests/S1 --timeout 60000 --reporter mochawesome --reporter-options reportDir=reports/S1,reportFilename=S1-selenium-report,quiet=true"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "mocha": "^10.7.3",
+    "mochawesome": "^7.1.3",
+    "selenium-webdriver": "^4.55.0"
+  }
+}

@@ -1,0 +1,4 @@
+backend/
+electrycle-react/
+node_modules/
+.env

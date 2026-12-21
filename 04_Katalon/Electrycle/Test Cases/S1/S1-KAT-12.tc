@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Home page shows one card per service returned by the API</description>
+   <name>S1-KAT-12</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d26fe1fb-dd81-4358-ab55-52cad730cad8</testCaseGuid>
+</TestCaseEntity>

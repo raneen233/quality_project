@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Every card has a 'Book Now' button</description>
+   <name>S1-KAT-15</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00128f48-3c54-410a-bc44-b440f923e603</testCaseGuid>
+</TestCaseEntity>

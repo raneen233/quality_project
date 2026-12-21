@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: 'Book Now' on the first card opens /book/its id</description>
+   <name>S1-KAT-16</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>88da8d82-a308-4b56-b750-017aca942198</testCaseGuid>
+</TestCaseEntity>

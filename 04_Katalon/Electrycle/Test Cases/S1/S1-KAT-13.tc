@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Every service card shows a non-empty name</description>
+   <name>S1-KAT-13</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d0f854a0-7668-466d-a92f-9519d89c13d5</testCaseGuid>
+</TestCaseEntity>

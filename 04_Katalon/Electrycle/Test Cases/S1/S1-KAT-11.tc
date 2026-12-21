@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Home page shows the services heading</description>
+   <name>S1-KAT-11</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c6edbf24-1d18-4c50-be79-83315a235e92</testCaseGuid>
+</TestCaseEntity>

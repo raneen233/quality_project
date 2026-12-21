@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Every service price is between 1 and 100000 EGP</description>
+   <name>S1-KAT-14</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>305d1c0d-c5c9-4e0a-98f0-58a5c750de2d</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Username 30 chars (at max) is accepted</description>
+   <name>S1-KAT-04</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5e295af7-0dac-445b-b014-adc792cbe606</testCaseGuid>
+</TestCaseEntity>

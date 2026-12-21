@@ -1,0 +1,38 @@
+ELECTRYCLE - RUN INSTRUCTIONS (CS442 Final Project)
+
+Requirements: Node.js 18+ (20 recommended), npm, MongoDB (local, or a MongoDB Atlas URI), Google Chrome.
+
+1) BACKEND API  (base URL: http://localhost:5000)
+   cd backend
+   npm install
+   copy .env.example to .env and set MONGO_URI (e.g. mongodb://127.0.0.1:27017/electrycle), PORT=5000, JWT_SECRET=any-string
+   node seedServices.js      (loads 4 sample services)
+   node createAdmin.js       (creates the admin account below)
+   node server.js            (prints "Server running on port 5000")
+   Check: open http://localhost:5000  -> "API is running"
+
+2) WEBSITE  (base URL: http://localhost:5173)
+   cd electrycle-react
+   npm install
+   npm run dev
+   The site calls the API at http://localhost:5000, so start the backend first.
+
+3) TEST ACCOUNTS
+   Admin: admin@electrycle.com / Admin@1234
+   User : register one at http://localhost:5173/register
+          (each student uses their own unique emails, e.g. s2_login_01@test.com)
+
+4) API ENDPOINTS
+   POST /api/users/register | POST /api/users/login | POST /api/users/reset-password
+   GET /api/users | DELETE /api/users/:id
+   GET/POST /api/services | PUT/DELETE /api/services/:id
+   GET/POST /api/bookings | GET /api/bookings/:userId | PUT/DELETE /api/bookings/:id
+   GET/POST /api/pickups | PUT/DELETE /api/pickups/:id
+   GET /api/devices
+
+5) PER-STUDENT TEST PROJECTS (fill in the paths once the folders exist)
+   Selenium : cd 05_Selenium && npm install && npx mocha tests/S<n>/ --timeout 60000
+   Jest/API : cd 06_API_Testing && npm install && npx jest S<n>
+   Katalon  : open 04_Katalon in Katalon Studio, run the suite for S<n>
+
+Tool versions: fill in (Node, Chrome, ChromeDriver, selenium-webdriver, Jest, Katalon Studio, Postman).

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Password 20 chars (at max) is accepted</description>
+   <name>S1-KAT-08</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>57fe5f47-a0de-4e0a-82e1-d0cf273ed979</testCaseGuid>
+</TestCaseEntity>

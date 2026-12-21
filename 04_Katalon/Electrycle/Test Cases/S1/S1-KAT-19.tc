@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: Unknown URL shows the 404 page</description>
+   <name>S1-KAT-19</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>80339fbb-fa95-4736-8c27-7c7b1577e5e3</testCaseGuid>
+</TestCaseEntity>

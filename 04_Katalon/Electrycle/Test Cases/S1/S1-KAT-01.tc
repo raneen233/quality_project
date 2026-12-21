@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Register with all fields valid</description>
+   <name>S1-KAT-01</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59d2b23a-03f2-4ec5-ae20-075a846b18f9</testCaseGuid>
+</TestCaseEntity>

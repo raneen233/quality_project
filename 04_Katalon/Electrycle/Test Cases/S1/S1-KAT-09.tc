@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Confirm password different from password is rejected</description>
+   <name>S1-KAT-09</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ce91a98-1398-481f-b9fc-3d2c547dfbb8</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Password 7 chars (min-1) is rejected</description>
+   <name>S1-KAT-06</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4e1fe038-891d-4014-8e0f-3d55e7ac5980</testCaseGuid>
+</TestCaseEntity>

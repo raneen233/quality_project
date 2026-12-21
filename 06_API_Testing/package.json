@@ -1,0 +1,16 @@
+{
+  "name": "electrycle-api-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest",
+    "test:s1": "jest S1 --verbose"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 20000
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

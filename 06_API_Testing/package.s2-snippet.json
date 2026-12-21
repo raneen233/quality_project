@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "test:s2": "jest S2 --runInBand --verbose --json --outputFile=S2/evidence/S2-jest-results.json"
+  },
+  "jest": { "testEnvironment": "node", "testTimeout": 15000 }
+}

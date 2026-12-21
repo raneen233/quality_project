@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Username 3 chars (at min) is accepted</description>
+   <name>S1-KAT-03</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59d94134-ee59-4a97-a530-d54230df43f4</testCaseGuid>
+</TestCaseEntity>

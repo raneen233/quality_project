@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: /serv first core service is 'Device Collection'</description>
+   <name>S1-KAT-20</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0877af9-246d-4b1e-9278-34aa8a4a7266</testCaseGuid>
+</TestCaseEntity>

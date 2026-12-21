@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Already registered email is rejected</description>
+   <name>S1-KAT-10</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>adf64bfd-7e87-41c0-ace3-b1dd5c5d55ce</testCaseGuid>
+</TestCaseEntity>

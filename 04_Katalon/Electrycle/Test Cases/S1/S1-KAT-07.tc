@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Password 8 chars (at min) is accepted</description>
+   <name>S1-KAT-07</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>47348c1d-2f55-45e7-bb6b-6ab49310bb81</testCaseGuid>
+</TestCaseEntity>

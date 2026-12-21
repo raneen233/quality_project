@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration: Username 2 chars (min-1) is rejected</description>
+   <name>S1-KAT-02</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>11a7943b-5525-4d76-a5c8-e646fea98f77</testCaseGuid>
+</TestCaseEntity>

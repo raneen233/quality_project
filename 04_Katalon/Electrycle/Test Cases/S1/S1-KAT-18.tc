@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Services Browse: /serv page shows the 'Recycle Now' button</description>
+   <name>S1-KAT-18</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a297dfa4-0e1e-477b-9f47-216eca23794c</testCaseGuid>
+</TestCaseEntity>
