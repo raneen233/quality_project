@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>bookings of two different users are both listed</description>
+   <name>S3-KAT-16</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9f5c5f53-0aca-44ad-8a96-5b0dee2d768f</testCaseGuid>
+</TestCaseEntity>

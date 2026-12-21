@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login with both fields empty</description>
+   <name>S2-KAT-07</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5b7af0bc-4bb3-5a73-bacf-1dc26cb94b85</testCaseGuid>
+</TestCaseEntity>

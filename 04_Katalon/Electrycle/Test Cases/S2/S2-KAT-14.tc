@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Number of cards equals the number of bookings returned by the API (1 booking)</description>
+   <name>S2-KAT-14</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed48e361-b7f1-5619-bd58-4faa543745b3</testCaseGuid>
+</TestCaseEntity>

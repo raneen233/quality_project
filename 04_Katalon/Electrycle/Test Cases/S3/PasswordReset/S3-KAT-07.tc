@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>valid partition: a 39-character password has no upper limit and is saved</description>
+   <name>S3-KAT-07</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0052894-6f2a-48c0-91be-1eb354fd836c</testCaseGuid>
+</TestCaseEntity>

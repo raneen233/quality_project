@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login with a one-character wrong password (length 1)</description>
+   <name>S2-KAT-08</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a306ec3f-bddd-57c1-be93-61d47b0c24ad</testCaseGuid>
+</TestCaseEntity>

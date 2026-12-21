@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Delete removes the row, the API no longer lists it, and it stays gone after a reload</description>
+   <name>S3-KAT-15</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>241e0048-8383-452e-b735-025a17416894</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>both password fields empty are blocked by the required fields on step 2</description>
+   <name>S3-KAT-04</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>216aa208-1a78-40b2-b850-e476eb3978f8</testCaseGuid>
+</TestCaseEntity>

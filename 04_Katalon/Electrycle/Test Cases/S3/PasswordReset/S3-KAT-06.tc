@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>extreme low value: 1-character password is rejected by the page</description>
+   <name>S3-KAT-06</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ba5f0d92-9122-4a47-939e-5239adb72620</testCaseGuid>
+</TestCaseEntity>

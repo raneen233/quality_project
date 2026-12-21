@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>boundary: new password of exactly 6 characters (min) is accepted and saved</description>
+   <name>S3-KAT-02</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b653a45-6ba3-4836-bbf3-fbd264daeb29</testCaseGuid>
+</TestCaseEntity>

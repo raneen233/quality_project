@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logout in the admin sidebar goes to /login and clears the stored session</description>
+   <name>S3-KAT-20</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>03cbde92-fa29-4c17-a411-0eefff181ccd</testCaseGuid>
+</TestCaseEntity>

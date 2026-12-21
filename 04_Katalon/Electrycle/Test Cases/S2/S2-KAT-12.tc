@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logged-in user with no bookings sees the empty message</description>
+   <name>S2-KAT-12</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2851e2b5-53cd-5265-a4f8-3e798d4df4e8</testCaseGuid>
+</TestCaseEntity>

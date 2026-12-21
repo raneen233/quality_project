@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login with an email that is not registered</description>
+   <name>S2-KAT-04</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d564716d-dafb-50e4-84a9-cfec1d4a4a2d</testCaseGuid>
+</TestCaseEntity>

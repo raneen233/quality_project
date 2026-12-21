@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Valid user logs in and is redirected to the home page</description>
+   <name>S2-KAT-01</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d3c5957-66e8-5d74-8fb2-1549130f9ed1</testCaseGuid>
+</TestCaseEntity>

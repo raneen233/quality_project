@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>after a reset the OLD password is rejected by the login page</description>
+   <name>S3-KAT-10</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>89ee5b0c-9309-4d84-8e61-b710d5b3f3eb</testCaseGuid>
+</TestCaseEntity>

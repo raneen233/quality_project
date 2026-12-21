@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>page shows the headings and all five sidebar links with Logout</description>
+   <name>S3-KAT-11</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>191b4875-1f86-4160-be45-d5d5d7ea76f1</testCaseGuid>
+</TestCaseEntity>

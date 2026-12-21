@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>a completed booking can be approved again (completed to approved)</description>
+   <name>S3-KAT-14</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e1cdeba-6fde-4da3-a462-1b9ceadee78d</testCaseGuid>
+</TestCaseEntity>

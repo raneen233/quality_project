@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>email without a dot after @ is accepted by the browser but not found</description>
+   <name>S3-KAT-08</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0fbc804-f06f-40bb-a8d0-4c5c119b55e1</testCaseGuid>
+</TestCaseEntity>

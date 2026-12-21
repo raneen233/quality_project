@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login with the shortest well-formed email a@b.c</description>
+   <name>S2-KAT-09</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1fc295b7-6866-5f6e-8bee-82746f1ae541</testCaseGuid>
+</TestCaseEntity>

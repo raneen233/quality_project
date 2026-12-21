@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>status path Pending to approved to completed on the same booking</description>
+   <name>S3-KAT-13</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0fb36b7c-41cc-4f57-a90d-ae9483e93ba1</testCaseGuid>
+</TestCaseEntity>

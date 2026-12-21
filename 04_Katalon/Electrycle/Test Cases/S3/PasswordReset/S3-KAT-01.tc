@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>valid email and valid new password (8 characters): alert, redirect, password saved</description>
+   <name>S3-KAT-01</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cbbc3bfb-25bd-46e5-894d-0238f0cd70d2</testCaseGuid>
+</TestCaseEntity>

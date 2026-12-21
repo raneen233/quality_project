@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>a new booking is listed with its name, phone, service name and status Pending</description>
+   <name>S3-KAT-12</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9ca04689-8c6a-40c6-a4dd-027613e65972</testCaseGuid>
+</TestCaseEntity>

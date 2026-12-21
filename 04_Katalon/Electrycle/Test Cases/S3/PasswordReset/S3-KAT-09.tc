@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>the Login link at the bottom of the page opens /login</description>
+   <name>S3-KAT-09</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b56be1dc-8d53-48e9-81f9-9f4db68b0775</testCaseGuid>
+</TestCaseEntity>

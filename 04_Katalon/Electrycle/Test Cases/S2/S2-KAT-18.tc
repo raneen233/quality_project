@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>A user does not see another user's bookings</description>
+   <name>S2-KAT-18</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d64c968a-7f4f-5444-aa9e-d1fcdfb5cede</testCaseGuid>
+</TestCaseEntity>

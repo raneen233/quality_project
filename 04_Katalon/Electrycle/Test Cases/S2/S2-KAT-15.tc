@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Cancel a booking removes it from the list</description>
+   <name>S2-KAT-15</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>27a5f23b-8315-5d5b-bada-9610cdeb1da6</testCaseGuid>
+</TestCaseEntity>

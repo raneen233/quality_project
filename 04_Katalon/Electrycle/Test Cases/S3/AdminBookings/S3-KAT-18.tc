@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>status colours: approved is blue and completed is green</description>
+   <name>S3-KAT-18</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>477188ef-cda1-424d-bf6a-b4147105e52a</testCaseGuid>
+</TestCaseEntity>

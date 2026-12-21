@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Cancel one of two bookings keeps the other one</description>
+   <name>S2-KAT-16</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>673382cb-ff13-567e-ac0c-dc16cb9c4334</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>a booking whose service does not exist shows a dash in the Service column</description>
+   <name>S3-KAT-19</name>
+   <tag></tag>
+   <comment>Admin bookings</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>300ad012-b6cf-48f7-bb4a-1728477a8b60</testCaseGuid>
+</TestCaseEntity>

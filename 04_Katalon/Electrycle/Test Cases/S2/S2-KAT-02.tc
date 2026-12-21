@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Admin logs in and is redirected to the dashboard</description>
+   <name>S2-KAT-02</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0942a4c5-23bc-5064-b81b-512b6c90c153</testCaseGuid>
+</TestCaseEntity>

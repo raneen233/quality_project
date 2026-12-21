@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Password is case sensitive: same letters, different case</description>
+   <name>S2-KAT-10</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5897a241-81c7-5ecd-a3af-f77cf66b364f</testCaseGuid>
+</TestCaseEntity>

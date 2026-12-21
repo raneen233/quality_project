@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Cancel the last booking, list goes from 1 to 0</description>
+   <name>S2-KAT-19</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fc9abf1b-dd90-5b5a-a600-509dfe0f5508</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login with correct email and wrong password</description>
+   <name>S2-KAT-03</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>210dbc56-1e89-5ce9-9930-e4ec64168556</testCaseGuid>
+</TestCaseEntity>

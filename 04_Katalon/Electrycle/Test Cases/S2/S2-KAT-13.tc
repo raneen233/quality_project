@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Booking card shows name, phone and status Pending</description>
+   <name>S2-KAT-13</name>
+   <tag>S2, My Bookings</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bc735616-fbe2-5870-b0d8-79b5b6803ac4</testCaseGuid>
+</TestCaseEntity>

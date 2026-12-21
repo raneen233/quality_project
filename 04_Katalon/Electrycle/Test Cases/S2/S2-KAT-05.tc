@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login with empty email (length 0) and a password</description>
+   <name>S2-KAT-05</name>
+   <tag>S2, Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00a57135-c41e-5e33-bbdb-aa57c0e3919b</testCaseGuid>
+</TestCaseEntity>

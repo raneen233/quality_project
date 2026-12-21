@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>unregistered email shows Email not found and stays on step 1</description>
+   <name>S3-KAT-03</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dbfd1548-3f32-40ab-b135-0443b04dbc77</testCaseGuid>
+</TestCaseEntity>

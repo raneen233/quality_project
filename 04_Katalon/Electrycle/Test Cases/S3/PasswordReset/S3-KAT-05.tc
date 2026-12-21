@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>different AND short passwords: the mismatch message wins (checked first)</description>
+   <name>S3-KAT-05</name>
+   <tag></tag>
+   <comment>Password reset</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2ab9d702-4506-4263-8830-7cb557779944</testCaseGuid>
+</TestCaseEntity>
